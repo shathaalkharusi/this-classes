@@ -12,6 +12,21 @@
 // 0
 
 // Write the class Counter here.
+class Counter{
+    value: number;
+
+    constructor(start: number = 0) {
+    this.value = start;
+  }
+
+  increment(): void {
+    this.value += 1;
+  }
+
+  reset(): void {
+    this.value = 0;
+  }
+}
 
 const likes = new Counter();
 const views = new Counter(10);
